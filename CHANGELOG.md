@@ -11,6 +11,10 @@ versioning follows [Semantic Versioning](https://semver.org/).
 - Field-test on a real campaign and refine CLAUDE.md
 - Optional: package as an installable agent skill
 
+### Changed
+
+- README: the Companion App section covers the World Studio, session plans, the table screen and ingest in the app.
+
 ## [0.6.0] - 2026-10-18
 
 ### Added

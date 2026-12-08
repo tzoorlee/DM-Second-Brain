@@ -175,9 +175,17 @@ just copy `CLAUDE.md` to the file your agent expects:
 
 ## Companion App (GUI)
 
-The **[DM-Second-Brain App](https://github.com/tzoorlee/DM-Second-Brain-app)** is a local web app for use _live during sessions_.
-It lives in its own repository and opens any campaign made from this template:
+The **[DM-Second-Brain App](https://github.com/tzoorlee/DM-Second-Brain-app)** is a local web app to build your world, prepare sessions and run them at the table.
+It lives in its own repository, opens any campaign made from this template, and can
+create new ones from it:
 
+- **Build the world** in the World Studio: a guided chat with an AI partner that drafts the
+  world bible, house rules and worldbuilding. Between sessions it also helps with new
+  design and interludes.
+- **Prepare the next session** with **+ Session**: it shows what is still open in the
+  campaign and helps you write a short plan in `output/` (not canon).
+- **Run it at the table** on one screen: the plan, your notes and a wiki search. Clues you
+  tick as revealed go into your notes.
 - **Search the wiki.** Ranked full-text search tolerates typos and accents
   ("silverbrok", "tomas" → "Tomás") and weighs titles and tags higher. It filters by
   type, `canon_status` and status.
@@ -186,6 +194,10 @@ It lives in its own repository and opens any campaign made from this template:
   it's safe to share your screen.
 - **Write session notes** with autocompletion for `[[wikilinks]]`. They are saved
   straight to this campaign's `raw/sessions/`, ready for the agent to ingest.
+- **Ingest sessions and design** in the app: you review every page before it reaches
+  `wiki/`. Interludes are still ingested by your agent.
+
+The AI features need an Anthropic API key; everything else works without one.
 
 To use it, clone the app next to your campaign and point it at the campaign folder:
 
